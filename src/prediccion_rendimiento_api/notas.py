@@ -9,7 +9,7 @@ def promedio_ponderado(notas: list[float], pesos: list[float]) -> float:
 
 def clasificar_riesgo(promedio: float)-> str:
     """Clasifica el riesgo académico según el promedio (escala 0-5)"""
-    if promedio < 3.0:
+    if promedio < 2.8:
         return "Alto"
     if promedio < 3.5:
         return "Medio"
